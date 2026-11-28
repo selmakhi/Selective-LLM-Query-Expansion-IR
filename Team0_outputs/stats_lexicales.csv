@@ -1,0 +1,17 @@
+Statistique,Valeur
+"N documents (corpus complet, exact)","2,049,729"
+"T mots (corpus complet, par espaces, exact)","1,645,399,946"
+N documents (échantillon),"45,000"
+T tokens bruts (échantillon),"34,552,331"
+T tokens sans mots vides (échantillon),"24,652,570"
+Longueur moyenne / document (sans mots vides),547.8
+Médiane / écart-type (sans mots vides),441 / 416.3
+Min / Max (sans mots vides),1 / 2032
+Vocabulaire V (échantillon),"585,219"
+TTR = V/T,0.02374
+"MATTR (fenêtre 500, 200 000 premiers tokens)",0.6094
+Hapax legomena (nombre),"269,432"
+Hapax (% du vocabulaire),46.0 %
+Exposant de Zipf α (tous les rangs),1.485
+Exposant de Zipf α (rangs 10 à 5 000),0.795
+Loi de Heaps : V = K·T^β,K = 20.35 ; β = 0.605

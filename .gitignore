@@ -1,0 +1,8 @@
+.venv/
+LongEval Train Collection/
+Team0_outputs/longeval_french_index/
+Team0_outputs/longeval_french_index_v2/
+__pycache__/
+.ipynb_checkpoints/
+Team0_outputs/test_index/
+Team0_outputs/runs/baseline_bm25_all_eligible_metrics.json

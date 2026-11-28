@@ -1,0 +1,11 @@
+Statistique,Valeur
+Nombre de documents N,"2,049,729"
+Total de mots T (tokens par espaces),"1,645,399,946"
+Longueur moyenne (T/N),802.74
+Médiane,684
+Écart-type,549.55
+Minimum,0
+Maximum,4725
+Percentile 5,76
+Percentile 95,1689
+Documents vides,6

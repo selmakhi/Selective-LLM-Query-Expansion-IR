@@ -1,0 +1,600 @@
+qid,query,n_judged,n_rel,team
+q0123103079215124,acte de vente bateau,18,7,Team 1
+q0123103079215188,areches beaufort,12,8,Team 1
+q0123103079215846,espace schengen,8,6,Team 1
+q0123103079215871,fauteuil de bureau,37,7,Team 1
+q0123103079215891,fontainebleau cinema,8,6,Team 1
+q0123103079215932,gateau chocolat sans oeuf,10,7,Team 1
+q0123103079215943,gateau magique,12,8,Team 1
+q0123103079215951,gateau rapide,21,6,Team 1
+q0123103079215952,gateau roulé,13,7,Team 1
+q0123103079215989,gratin choux fleur pomme de terre,15,6,Team 1
+q0123103079216168,langue de veau,17,10,Team 1
+q0123103079216174,lapin aux pruneaux,18,12,Team 1
+q0123103079216223,les plus beaux seins du monde,19,6,Team 1
+q0123103079216251,location voiture longue duree,16,6,Team 1
+q0123103079216261,loi 1905,11,8,Team 1
+q0123103079216294,loi kouchner,7,7,Team 1
+q0123103079216401,melissa laveaux,7,6,Team 1
+q0123103079216497,niveau nappes phreatiques,15,6,Team 1
+q0123103079216539,ormeau,7,6,Team 1
+q0123103079216557,panneau solaire,32,6,Team 1
+q0123103079216586,permis bateau,17,9,Team 1
+q0123103079216672,pomme de terre,12,7,Team 1
+q0123103079216673,pomme de terre au four,19,10,Team 1
+q0123103079216681,pomme de terre sautees,12,6,Team 1
+q0123103079216803,recette lapin aux pruneaux,7,6,Team 1
+q0123103079216804,recette maquereau,27,11,Team 1
+q0123103079216805,recette navarin d'agneau,15,6,Team 1
+q0123103079216808,recette paupiette de veau,16,10,Team 1
+q0123103079216810,recette poireau saumon,6,6,Team 1
+q0123103079216813,recette quasi de veau,14,6,Team 1
+q0123103079216820,recette épaule d'agneau,7,6,Team 1
+q0123103079216885,rideaux en lin,15,7,Team 1
+q0123103079216891,roti d'agneau,8,7,Team 1
+q0123103079216892,roti de veau cocotte,6,6,Team 1
+q0123103079216930,saur espace client,6,6,Team 1
+q0123103079216950,simulateur impots sur le revenu,7,7,Team 1
+q0123103079216954,simulation impots 2023,8,6,Team 1
+q0123103079216957,smaf touseau,14,6,Team 1
+q0123103079216962,sophie marceau,36,8,Team 1
+q0123103079216963,sosh espace client,8,6,Team 1
+q0123103079216964,soupe aux poireaux,10,6,Team 1
+q0123103079216971,spiritofcadeau,7,6,Team 1
+q0123103079217044,taxe habitation residence secondaire,12,6,Team 1
+q0123103079217084,total energies,19,6,Team 1
+q0123103079217125,velouté de poireau,14,10,Team 1
+q0123103079217133,verbe chaloir,7,6,Team 1
+q0123111669149796,association loi 1901,18,8,Team 1
+q0123111669150377,emploi psychologue rhone,32,7,Team 1
+q0123111669150381,emploi terriotrial,22,9,Team 1
+q0123111669150398,eni espace client,14,7,Team 1
+q0123111669150527,gateau au chocolat rapide,8,6,Team 1
+q0123111669150540,gateau chocolat,24,14,Team 1
+q0123111669150542,gateau de crêpes,33,8,Team 1
+q0123111669150546,gateau invisible,14,7,Team 1
+q0123111669150548,gateau marbre,19,10,Team 1
+q0123111669150551,gateau noix,22,9,Team 1
+q0123111669150623,gâteau banane,11,7,Team 1
+q0123111669150632,gâteau à l'ananas,11,6,Team 1
+q0123111669150647,horoscope 2023 verseau,14,6,Team 1
+q0123111669150756,le bureau des légendes,15,7,Team 1
+q0123111669150911,manifestation paris,16,6,Team 1
+q0123111669150946,meilleur antivirus,10,6,Team 1
+q0123111669150957,meteo areche beaufort,15,6,Team 1
+q0123111669151093,orange espace client,9,6,Team 1
+q0123111669151117,panneau osb,16,10,Team 1
+q0123111669151248,pomme de terre grenaille au four,11,6,Team 1
+q0123111669151255,pommes de terre sautées,22,9,Team 1
+q0123111669151303,prix du baril de petrole,8,6,Team 1
+q0123111669151336,quasi de veau,27,11,Team 1
+q0123111669151378,recette gateau de semoule,8,7,Team 1
+q0123111669151703,veolia espace client,10,8,Team 1
+q01231174,loi climat et résilience,13,7,Team 1
+q0123120259084322,aide à la mobilité pole emploi,11,6,Team 1
+q0123120259084405,bateau corse,18,8,Team 1
+q0123120259084618,chateau de pierrefonds,14,6,Team 1
+q0123120259084673,cheques energie,10,7,Team 1
+q0123120259084719,circulation bordeaux,14,9,Team 1
+q0123120259084808,credit voiture,19,6,Team 1
+q0123120259085112,filet de maquereau,9,6,Team 1
+q0123120259085170,gateau aux noix,18,12,Team 1
+q0123120259085172,gateau aux poires,16,9,Team 1
+q0123120259085234,grenadin de veau,15,10,Team 1
+q0123120259085276,gâteau semoule,12,7,Team 1
+q0123120259085307,housse protection voiture,17,6,Team 1
+q0123120259085363,jarret de veau,14,7,Team 1
+q0123120259085501,location voiture particulier,14,6,Team 1
+q0123120259085533,loi littoral,9,6,Team 1
+q0123120259085543,loi warsman,30,6,Team 1
+q0123120259085645,meteo areches beaufort,9,6,Team 1
+q0123120259085723,nettoyage argenterie,8,6,Team 1
+q0123120259085730,niveau langue,9,6,Team 1
+q0123120259085984,pompes à chaleur air eau,26,6,Team 1
+q0123120259086063,quiche poireaux,12,10,Team 1
+q0123120259086075,recette blanquette de veau,32,13,Team 1
+q0123120259086084,recette fondue de poireaux,14,8,Team 1
+q0123120259086088,recette gateau au yaourt,17,14,Team 1
+q0123120259086092,recette gateau marbré,11,7,Team 1
+q0123120259086102,recette langue de veau,15,6,Team 1
+q0123120259086109,recette poireaux,35,13,Team 1
+q0123120259086178,rideaux occultants,13,6,Team 1
+q0123120259086252,simulateur impots,8,6,Team 1
+q0123120259086257,simulation impots,10,6,Team 1
+q0123120259086266,soupe de poireaux,22,11,Team 1
+q0123120259086322,tableau périodique,7,6,Team 1
+q0123120259086356,taxi bordeaux,10,6,Team 1
+q0123120259086392,terreur nocturne,9,6,Team 1
+q01231206,loi veil,7,6,Team 1
+q01231281,maquereaux au vin blanc,9,6,Team 1
+q0123128849018974,argent,16,7,Team 1
+q0123128849019139,calcul impots,9,7,Team 1
+q0123128849019242,chauffe eau atlantic,14,6,Team 1
+q0123128849019315,collecteur d'eau de pluie,39,8,Team 1
+q0123128849019356,corbeau,20,6,Team 1
+q0123128849019403,curry d'agneau,12,6,Team 1
+q0123128849019404,curry de veau,21,7,Team 1
+q0123128849019515,emploi senior,12,6,Team 1
+q0123128849019638,fondu de poireaux,12,12,Team 1
+q0123128849019687,gateau banane,32,11,Team 1
+q0123128849019713,gilles raveaud,18,7,Team 1
+q0123128849019748,gâteau au yaourt,16,9,Team 1
+q0123128849019757,gâteau de savoie,34,6,Team 2
+q0123128849019864,jeu des drapeaux,9,6,Team 2
+q0123128849019865,jeu voiture,9,6,Team 2
+q0123128849019896,la peau de chagrin,18,8,Team 2
+q0123128849019984,location voiture corse,23,7,Team 2
+q0123128849019985,location voiture dublin,25,7,Team 2
+q0123128849019990,location voiture islande,14,7,Team 2
+q0123128849020066,mairie de chateaudun,15,6,Team 2
+q0123128849020090,maquereau au vin blanc,22,7,Team 2
+q0123128849020196,navarin d'agneau,12,12,Team 2
+q0123128849020285,papillomavirus,13,7,Team 2
+q0123128849020302,peau de chagrin,9,7,Team 2
+q0123128849020322,place de l'emploi public,44,11,Team 2
+q0123128849020360,pole emploi .fr,20,7,Team 2
+q0123128849020373,pole emploi mon compte,16,8,Team 2
+q0123128849020472,pôle emploi,12,7,Team 2
+q0123128849020507,recette de gâteau au yaourt,9,7,Team 2
+q0123128849020523,recette gateau de foie,14,6,Team 2
+q0123128849020529,recette gratin de pomme de terre,19,8,Team 2
+q0123128849020543,recette pomme de terre au four,32,6,Team 2
+q0123128849020553,recette tete de veau,11,8,Team 2
+q0123128849020600,restaurant beauvais,51,7,Team 2
+q0123128849020678,saucisse de morteau,30,9,Team 2
+q0123128849020679,saute de veau,16,12,Team 2
+q0123128849020762,tajine agneau,37,8,Team 2
+q0123128849020774,taxe habitation 2022,10,7,Team 2
+q0123128849020865,tête de veau,15,7,Team 2
+q0123128849020895,vendre sa voiture,17,6,Team 2
+q0123128849020966,échelle de beaufort,7,6,Team 2
+q0123137438953600,bouygues espace client,6,6,Team 2
+q0123137438953670,chateau a vendre,20,6,Team 2
+q0123137438953839,cuve récupération eau de pluie,37,6,Team 2
+q0123137438953927,espace aragon,6,6,Team 2
+q0123137438954004,galette de pomme de terre,26,6,Team 2
+q0123137438954008,gateau au chocolat sans beurre,10,7,Team 2
+q0123137438954049,gâteau au chocolat,22,14,Team 2
+q0123137438954113,irm bordeaux,14,6,Team 2
+q0123137438954115,jeu drapeau,17,8,Team 2
+q0123137438954219,loi rist,20,7,Team 2
+q0123137438954382,panneaux bois,34,7,Team 2
+q0123137438954443,pomme de terre grenaille,9,6,Team 2
+q0123137438954549,rennes le chateau,10,7,Team 2
+q0123137438954650,tajine veau,9,6,Team 2
+q0123137438954652,tarte aux poireaux,20,16,Team 2
+q0123137438954702,tête de veau sauce gribiche,8,6,Team 2
+q0123137438954719,veau recette,17,6,Team 2
+q0123137438954745,voiture electrique occasion,37,7,Team 2
+q01231375,météo bordeaux,16,7,Team 2
+q01231511,peau atopique,7,6,Team 2
+q01231558,poire de terre,19,6,Team 2
+q01231611,pommes de terre farcies,21,12,Team 2
+q012317179869295,axoa de veau,10,6,Team 2
+q012317179869503,chateau de biron,8,6,Team 2
+q012317179869507,chateau de fontainebleau,7,6,Team 2
+q012317179869545,chauffe eau instantané,14,6,Team 2
+q012317179869597,cinque terre,20,7,Team 2
+q012317179869644,comparatif anti virus,13,6,Team 2
+q012317179869764,docetaxel,29,7,Team 2
+q012317179869864,engie espace client,7,7,Team 2
+q012317179869873,escabeau 3 marches,31,6,Team 2
+q012317179869921,espace sheingen,8,6,Team 2
+q012317179869999,gateau a la banane,29,9,Team 2
+q012317179870005,gateau au yaourt,35,19,Team 2
+q012317179870014,gateau de riz,9,7,Team 2
+q012317179870025,gateau pommes,21,8,Team 2
+q012317179870027,gateau sans oeufs,12,6,Team 2
+q012317179870047,gratin pommes de terre,16,9,Team 2
+q012317179870064,guerre de sécession,11,6,Team 2
+q012317179870072,gâteau a la banane,11,6,Team 2
+q012317179870096,heure argentine,8,6,Team 2
+q012317179870156,impots.gouv mon compte,10,6,Team 2
+q012317179870180,jeux de guerre,11,8,Team 2
+q012317179870181,jeux de guerre gratuit,9,8,Team 2
+q012317179870399,maquereaux au four,12,6,Team 2
+q012317179870532,niveau des nappes phréatiques,21,7,Team 2
+q012317179870754,pomme de terre farcie,25,10,Team 2
+q012317179870881,recette far pruneaux,11,6,Team 2
+q012317179870884,recette gateau banane chocolat,7,6,Team 2
+q012317179870887,recette gateau sans oeuf,8,7,Team 2
+q012317179870893,recette gâteau rapide,26,6,Team 2
+q012317179870903,recette tête de veau,22,9,Team 2
+q012317179870904,recette veau marengo,7,6,Team 2
+q012317179870971,rouleaux de printemps,11,9,Team 2
+q012317179871036,sophie marceau nue,35,6,Team 2
+q012317179871041,soupe poireaux pommes de terre,13,8,Team 2
+q012317179871073,tableau d amortissement,12,7,Team 2
+q012317179871092,tagine agneau,21,8,Team 2
+q012317179871170,totalenergies,28,9,Team 2
+q012317179871226,virus de la grippe,9,6,Team 2
+q012317179871244,voiture occasion belgique,15,6,Team 2
+q01231718,recette de veau,10,6,Team 2
+q01231727,recette gateau pomme,12,6,Team 2
+q01231739,recette pomme de terre sautées,13,6,Team 2
+q01231744,recette ragout d'agneau,9,6,Team 2
+q01231789,restaurant bordeaux,22,6,Team 2
+q012318,affaire outreau,42,6,Team 2
+q0123180,blanquette de veau recette,15,7,Team 2
+q01231829,roti de veau recette,14,6,Team 2
+q01231861,salade pomme de terre,12,6,Team 2
+q01231876,selle agneau,22,8,Team 2
+q01231907,soupe poireaux pomme de terre,13,10,Team 2
+q01231960,tajine poulet pruneau,7,7,Team 2
+q01231968,tarte poireaux saumon,11,7,Team 2
+q01231975,taxe d'abitation,15,7,Team 2
+q01232109,voiture,16,8,Team 2
+q0123240,cadeau femme,9,6,Team 2
+q012325769803934,beauvais,15,6,Team 2
+q012325769804040,carte cadeau fnac,10,6,Team 2
+q012325769804270,cote de veau,9,7,Team 2
+q012325769804278,couscous agneau,16,8,Team 2
+q012325769804478,emplois.inclusion.beta.gouv.fr,12,6,Team 2
+q012325769804591,fondue poireau,11,6,Team 2
+q012325769804677,gratin de pomme de terre,16,7,Team 2
+q012325769804703,gâteau aux pommes,14,11,Team 2
+q012325769804711,gâteau de crêpes,11,6,Team 2
+q012325769804722,gâteau à la vanille,12,8,Team 2
+q012325769804744,hotel valloire,8,6,Team 2
+q012325769804770,impots,16,6,Team 2
+q012325769804777,impots locaux,7,6,Team 2
+q012325769804782,impots.goouv.fr,46,10,Team 2
+q012325769804793,info trafic bordeaux,11,7,Team 3
+q012325769804997,ma prime energie,11,6,Team 3
+q012325769805078,meteo chateauroux,14,7,Team 3
+q012325769805281,pathe beaugrenelle,8,6,Team 3
+q012325769805337,pole emploi,27,8,Team 3
+q012325769805427,primes energie,13,6,Team 3
+q012325769805482,quiche poireau,19,10,Team 3
+q012325769805493,ragout de veau,11,6,Team 3
+q012325769805502,recette de pomme de terre,33,6,Team 3
+q012325769805505,recette epaule agneau,14,6,Team 3
+q012325769805509,recette gateau,28,7,Team 3
+q012325769805513,recette gateau moelleux,21,6,Team 3
+q012325769805520,recette gâteau aux pommes,22,12,Team 3
+q012325769805521,recette gâteau de semoule,9,7,Team 3
+q012325769805532,recette ris de veau,18,7,Team 3
+q012325769805536,recette saute de veau,22,10,Team 3
+q012325769805594,rideau thermique,31,6,Team 3
+q012325769805793,terre vegetale,8,6,Team 3
+q012325769805806,tete de veau,34,9,Team 3
+q012325769805887,virus respiratoire syncytial,10,7,Team 3
+q012325769805901,voiture collaborateur,19,6,Team 3
+q012325769805922,voitures d'occasion,20,6,Team 3
+q012325769805941,épaule d'agneau au four,9,6,Team 3
+q012334359738473,avis de decès loire,14,6,Team 3
+q012334359738534,benureau,28,7,Team 3
+q012334359738597,cadeau retraite,13,6,Team 3
+q012334359738606,caf loire atlantique,7,6,Team 3
+q012334359738733,cheque energie.gouv.fr,13,7,Team 3
+q012334359738885,cuisson poireaux,29,7,Team 3
+q012334359739042,escalope de veau,6,6,Team 3
+q012334359739164,galettes de pommes de terre,18,6,Team 3
+q012334359739172,gateau au chocolat,25,17,Team 3
+q012334359739173,gateau au pommes,15,9,Team 3
+q012334359739185,gateau des rois,17,10,Team 3
+q012334359739190,gateau moelleux au chocolat,10,8,Team 3
+q012334359739191,gateau moelleux aux pommes,13,9,Team 3
+q012334359739201,gateau yaourt,21,12,Team 3
+q012334359739279,gâteau à la banane,12,9,Team 3
+q012334359739306,horoscope verseau,15,8,Team 3
+q012334359739340,impots .gouv.fr,21,6,Team 3
+q012334359739353,impots.gouv.fr espace particulier,10,6,Team 3
+q012334359739354,impots.gouv.fr mon espace particulier,12,7,Team 3
+q012334359739511,loi de wien,12,7,Team 3
+q012334359739531,loi sapin 2,12,6,Team 3
+q012334359739612,maquette bateau,32,6,Team 3
+q012334359739765,oligosol cuivre or argent,14,6,Team 3
+q012334359739811,panneau pocket,17,6,Team 3
+q012334359739812,panneau polyuréthane,14,6,Team 3
+q012334359739917,pole emploi démission,14,6,Team 3
+q012334359739951,pomme de terre saute,8,6,Team 3
+q012334359740048,recette blanquette veau,11,6,Team 3
+q012334359740054,recette couteaux,8,6,Team 3
+q012334359740055,recette de gâteau,14,6,Team 3
+q012334359740060,recette gateau au citron,10,7,Team 3
+q012334359740068,recette gâteau au yaourt,7,6,Team 3
+q012334359740078,recette souris d'agneau,47,12,Team 3
+q012334359740079,recette tarte aux poireaux,7,6,Team 3
+q012334359740083,recettes poireaux,17,8,Team 3
+q012334359740179,rôti de veau,24,8,Team 3
+q012334359740223,soupe poireaux,12,9,Team 3
+q012334359740256,tableau amortissement,11,8,Team 3
+q012334359740340,terres rares,15,9,Team 3
+q012334359740387,valloire,22,7,Team 3
+q012334359740431,voiture lld,8,6,Team 3
+q012334359740456,yoann barbereau,8,6,Team 3
+q012334359740467,éloi laurent,9,7,Team 3
+q0123387,cheque energie . gouv,12,6,Team 3
+q012342949673025,annuaire barreau de paris,12,6,Team 3
+q012342949673026,anti virus gratuit,16,6,Team 3
+q012342949673122,beaux mecs,53,6,Team 3
+q012342949673434,clinique beauregard marseille,9,6,Team 3
+q012342949673521,cote voiture,12,7,Team 3
+q012342949673562,cuisiner des poireaux,37,6,Team 3
+q012342949673569,cuisson langue de veau,11,7,Team 3
+q012342949673698,edf espace client,29,8,Team 3
+q012342949673847,fondue poireaux,17,9,Team 3
+q012342949673890,gateau aux bananes,8,6,Team 3
+q012342949673902,gateau de savoie,27,8,Team 3
+q012342949673916,gateau orange,14,8,Team 3
+q012342949673921,gateau à l'orange,11,6,Team 3
+q012342949673934,giraudeau,13,6,Team 3
+q012342949674091,jambonneau recette,10,6,Team 3
+q012342949674095,je de voiture,16,8,Team 3
+q012342949674097,jeu de guerre,10,7,Team 3
+q012342949674204,les piliers de la terre,16,8,Team 3
+q012342949674221,location voiture,48,9,Team 3
+q012342949674258,loi diard,9,7,Team 3
+q012342949674351,marquenterre,7,6,Team 3
+q012342949674521,osso bucco veau,20,7,Team 3
+q012342949674619,plus beaux seins,13,6,Team 3
+q012342949674641,pole emploi cv,11,6,Team 3
+q012342949674747,projet de loi retraite,30,6,Team 3
+q012342949674771,quiche aux poireaux,36,12,Team 3
+q012342949674773,quiz drapeaux du monde,8,6,Team 3
+q012342949674788,recette gateau au chocolat,16,12,Team 3
+q012342949674805,recette tendrons de veau,12,6,Team 3
+q012342949674976,tableau,8,6,Team 3
+q012342949675007,tajine d'agneau,49,10,Team 3
+q012342949675118,veau maringo,11,6,Team 3
+q012342949675120,veau orlof,45,10,Team 3
+q012342949675123,veloute de poireaux,18,9,Team 3
+q012342949675202,www impots.gouv.fr,40,9,Team 3
+q012342949675208,xavier moreau,25,7,Team 3
+q012351539607555,a l'ouest rien de nouveau,24,6,Team 3
+q012351539607676,bareme impots 2023,12,7,Team 3
+q012351539607705,beaume du tigre,15,7,Team 3
+q012351539607713,beautymix,8,6,Team 3
+q012351539607720,beaux mecs nus,14,7,Team 3
+q012351539607817,cap emploi,11,7,Team 3
+q012351539607916,chateau petrus,16,6,Team 3
+q012351539607924,chateaubriand,12,6,Team 3
+q012351539608015,clinique du sport bordeaux,8,6,Team 3
+q012351539608090,couteau de chasse,16,6,Team 3
+q012351539608370,fuseaux horaires,19,8,Team 3
+q012351539608390,gateau chocolat courgette,9,7,Team 3
+q012351539608396,gateau de crepe,14,6,Team 3
+q012351539608433,grain de beauté,32,6,Team 3
+q012351539608437,gratin de pommes de terre,32,15,Team 3
+q012351539608475,gâteau de pain,13,6,Team 3
+q012351539608479,gâteau moelleux aux pommes,12,8,Team 3
+q012351539608481,gâteau nantais,10,8,Team 4
+q012351539608546,impots.gouv.fr particulier,24,7,Team 4
+q012351539608580,kit panneaux solaire,17,9,Team 4
+q012351539608734,loi de murphy,12,7,Team 4
+q012351539608748,loi lme,27,9,Team 4
+q012351539608753,loi normale,9,6,Team 4
+q012351539608814,maison à vendre loiret,10,6,Team 4
+q012351539608868,meteo bordeaux,9,7,Team 4
+q012351539608927,méthode nadeau,14,6,Team 4
+q012351539608997,ohm energie,8,7,Team 4
+q012351539609010,omelette pomme de terre,16,8,Team 4
+q012351539609030,panneau hpl,9,6,Team 4
+q012351539609031,panneau isolant,14,6,Team 4
+q012351539609124,poireaux,33,8,Team 4
+q012351539609164,pomme de terre agata,8,6,Team 4
+q012351539609167,pommes de terre au four,37,8,Team 4
+q012351539609171,pompe a chaleur eau eau,20,7,Team 4
+q012351539609257,ragout agneau,7,6,Team 4
+q012351539609266,recette escalope de veau,10,8,Team 4
+q012351539609277,recette gâteau roulé,10,7,Team 4
+q012351539609280,recette paupiettes de veau,16,9,Team 4
+q012351539609283,recette sauté de veau,35,10,Team 4
+q012351539609284,recette tajine agneau,19,7,Team 4
+q012351539609355,rognon de veau,34,14,Team 4
+q012351539609460,tango argentin,20,6,Team 4
+q012351539609556,veau marengo,15,7,Team 4
+q012360129542221,aspirateur de copeaux de bois,17,6,Team 4
+q012360129542223,asselineau,9,7,Team 4
+q012360129542225,assurance retraite mon espace,16,7,Team 4
+q012360129542268,bateaux mouches,10,8,Team 4
+q012360129542280,beauty mix,10,7,Team 4
+q012360129542490,chateau à vendre,22,6,Team 4
+q012360129542507,chaumont sur loire,10,6,Team 4
+q012360129542513,cheque energie,18,7,Team 4
+q012360129542553,ciné concarneau,12,7,Team 4
+q012360129542681,cytomegalovirus,39,7,Team 4
+q012360129542982,gateau au citron,10,9,Team 4
+q012360129542987,gateau aux pruneaux,11,6,Team 4
+q012360129543032,gigot agneau,12,7,Team 4
+q012360129543076,gâteau patate douce,7,6,Team 4
+q012360129543336,loi sru,6,6,Team 4
+q012360129543551,offre emploi,23,7,Team 4
+q012360129543646,place de l'emploi  public,8,7,Team 4
+q012360129543670,poireaux vinaigrette,11,6,Team 4
+q012360129543730,porte manteau,26,6,Team 4
+q012360129543752,prime conversion voiture,10,6,Team 4
+q012360129543760,primeenergie,37,6,Team 4
+q012360129543778,purée de pommes de terre,8,7,Team 4
+q012360129543807,reau,48,6,Team 4
+q012360129543829,recette poireau,10,8,Team 4
+q012360129543888,rideau isolant thermique,28,6,Team 4
+q012360129543895,ris de veau,22,13,Team 4
+q012360129543904,roti de veau,28,13,Team 4
+q012360129543948,saute de veau aux olives,10,6,Team 4
+q012360129543949,sauté agneau,9,6,Team 4
+q012360129544028,tarte au poireau,22,7,Team 4
+q012360129544055,terre de sommières,12,7,Team 4
+q012360129544145,vendez votre voiture,18,6,Team 4
+q012360129544148,vente chateau,15,6,Team 4
+q0123607,distance terre lune,6,6,Team 4
+q0123626,drapeau turquie,18,6,Team 4
+q012368719476779,agneau de 7 heures,9,6,Team 4
+q012368719476916,blanquette de veau,37,19,Team 4
+q012368719477051,chasse d'eau porcher,18,6,Team 4
+q012368719477381,eloi laurent,33,7,Team 4
+q012368719477402,enduit terre,12,6,Team 4
+q012368719477418,epaule d'agneau,10,9,Team 4
+q012368719477495,far aux pruneaux,10,10,Team 4
+q012368719477549,gateau a la creme de marron,14,6,Team 4
+q012368719477553,gateau au chocolat facile,10,6,Team 4
+q012368719477560,gateau banane chocolat,10,7,Team 4
+q012368719477561,gateau basque,16,10,Team 4
+q012368719477563,gateau breton,12,6,Team 4
+q012368719477564,gateau carotte,12,7,Team 4
+q012368719477575,gateau nature,16,10,Team 4
+q012368719477635,gâteau invisible,8,6,Team 4
+q012368719477640,gâteau yaourt,19,10,Team 4
+q012368719477878,loi chatel,12,6,Team 4
+q012368719477970,malterie du chateau,8,6,Team 4
+q012368719477997,melon d'eau,10,6,Team 4
+q012368719478179,paupiettes de veau,16,13,Team 4
+q012368719478205,place emploi public,26,6,Team 4
+q012368719478346,projet loi retraite,23,8,Team 4
+q012368719478381,recette avec poireaux,11,7,Team 4
+q012368719478390,recette foie de veau,23,7,Team 4
+q012368719478391,recette galette de pomme de terre,11,7,Team 4
+q012368719478400,recette gateau yaourt,31,13,Team 4
+q012368719478413,recette quiche poireau,20,6,Team 4
+q012368719478416,recette roti de veau,31,7,Team 4
+q012368719478418,recette velouté poireaux,14,6,Team 4
+q012368719478425,recuperateur eau de pluie,14,6,Team 4
+q012368719478460,rideaux,17,6,Team 4
+q012368719478585,tajine de veau,13,6,Team 4
+q012368719478595,taxe d'aménagement,14,8,Team 4
+q012368719478619,terre de liens,14,6,Team 4
+q012377309411367,alliance police,8,6,Team 4
+q012377309411389,argent coloidal,19,6,Team 4
+q012377309411485,biseau,10,6,Team 4
+q012377309411636,cesu espace personnel,8,6,Team 4
+q012377309411653,chapeau de pluie femme,17,7,Team 4
+q012377309411708,chateaux de la loire,11,8,Team 4
+q012377309411756,cinema fontainebleau,8,6,Team 4
+q012377309411875,cuve à eau,21,8,Team 4
+q012377309412122,fondue de poireaux,27,18,Team 4
+q012377309412155,gateau a l'ananas,28,6,Team 4
+q012377309412160,gateau aux 3 chocolats,9,6,Team 4
+q012377309412172,gateau de crepes,19,12,Team 4
+q012377309412178,gateau mascarpone,10,6,Team 4
+q012377309412180,gateau nantais,20,10,Team 4
+q012377309412230,guerre du vietnam,10,8,Team 4
+q012377309412240,gâteau chocolat banane,8,6,Team 4
+q012377309412464,loi de normandie,9,6,Team 4
+q012377309412611,mgen bordeaux,9,6,Team 4
+q012377309412676,navarin agneau,11,6,Team 4
+q012377309412785,panneaux solaires hybrides,8,6,Team 4
+q012377309412992,recette far aux pruneaux,10,8,Team 4
+q012377309413003,recette gaufre pomme de terre,22,6,Team 4
+q012377309413012,recette pomme de terre,32,9,Team 4
+q012377309413018,recette tarte poireaux,22,10,Team 4
+q012377309413020,recette veau,25,7,Team 4
+q012377309413040,renault espace,19,7,Team 5
+q012377309413088,roti de veau orloff,10,6,Team 5
+q012377309413140,saute d'agneau,12,7,Team 5
+q012377309413165,simulateur impots 2023,23,8,Team 5
+q012377309413176,soupe poireau pomme de terre,10,6,Team 5
+q012377309413177,souris d'agneau,38,11,Team 5
+q012377309413229,tarte aux poireau,15,7,Team 5
+q012377309413413,webcam plateau de beille,9,6,Team 5
+q012377309413414,webcam valloire,9,7,Team 5
+q0123805,filet mignon de veau,33,6,Team 5
+q0123836,galette pomme de terre,26,6,Team 5
+q0123854,gateau coing,14,6,Team 5
+q0123855,gateau creusois,7,6,Team 5
+q012385899345929,a couteau tiré,13,6,Team 5
+q012385899345944,achat voiture occasion,24,7,Team 5
+q012385899346042,assurance voiture,28,7,Team 5
+q012385899346077,bareme impots,15,6,Team 5
+q01238589934616,aeroport bordeaux,9,6,Team 5
+q012385899346176,bureau des legendes,15,6,Team 5
+q012385899346181,bureau vallee,7,6,Team 5
+q012385899346279,chants d'oiseaux,13,6,Team 5
+q012385899346292,chateau blois,6,6,Team 5
+q012385899346305,chateau de la rochefoucault,13,7,Team 5
+q012385899346701,epaule agneau,27,7,Team 5
+q012385899346705,escabeau,27,7,Team 5
+q012385899346716,espace client ag2r,8,6,Team 5
+q012385899346746,espace retraite,11,6,Team 5
+q012385899346849,gateau,14,7,Team 5
+q012385899346870,gateau de semoule,22,12,Team 5
+q012385899346873,gateau marron,11,6,Team 5
+q012385899346893,gigot d'agneau au four,15,7,Team 5
+q012385899346907,gratin de poireaux,32,11,Team 5
+q012385899346910,gratin poireaux,13,7,Team 5
+q012385899347010,impots.gouv.fr espace personnel,21,8,Team 5
+q012385899347011,impots.gouv.fr mon compte,13,6,Team 5
+q012385899347046,jeux de voiture,12,8,Team 5
+q01238589934750,beaucourt,14,6,Team 5
+q012385899347697,prime energie,31,13,Team 5
+q012385899347753,recette gateau basque,19,8,Team 5
+q01238589934776,blanquette veau,14,7,Team 5
+q012385899347773,recette soupe de poireaux,7,7,Team 5
+q012385899347777,recette tendron de veau,11,6,Team 5
+q012385899347973,tableau périodique des éléments,14,7,Team 5
+q012385899347983,tarte poireau,18,11,Team 5
+q012385899348057,trafic bordeaux,11,7,Team 5
+q012385899348066,tringle rideau de porte,10,6,Team 5
+q01238589934811,bureau vallée,7,6,Team 5
+q012385899348117,voiture cupra,8,6,Team 5
+q012385899348141,voiture sans permis,23,6,Team 5
+q01238589934950,chauffe eau thermo dynamique,31,7,Team 5
+q01238589934987,chèque energie,30,9,Team 5
+q01238589935126,cuve eau,21,6,Team 5
+q01238589935205,eau de bleuet,8,6,Team 5
+q01238589935284,espace client eni,10,6,Team 5
+q01238589935360,foie de veau,11,6,Team 5
+q01238589935397,gateau arc en ciel,12,6,Team 5
+q01238589935404,gateau aux pommes,26,17,Team 5
+q01238589935410,gateau de pain perdu,17,6,Team 5
+q01238589935445,gratin poireau,14,8,Team 5
+q01238589935476,gâteau aux noix,23,6,Team 5
+q01238589935482,gâteau fromage blanc,13,6,Team 5
+q01238589935491,gâteau pommes,17,9,Team 5
+q01238589935668,leasing voiture,10,6,Team 5
+q01238589935714,location de voiture,12,6,Team 5
+q01238589935725,location voiture irlande,21,7,Team 5
+q01238589935833,marina beaulieu,28,6,Team 5
+q01238589935975,offre d'emplois,14,6,Team 5
+q01238589936142,pomme de terre spunta,26,6,Team 5
+q01238589936152,pommes de terre sautees,17,11,Team 5
+q01238589936154,pompe a chaleur air eau,42,8,Team 5
+q01238589936259,recette coeur de veau,12,6,Team 5
+q01238589936264,recette gateau banane,12,8,Team 5
+q01238589936268,recette gateau nantais,6,6,Team 5
+q01238589936271,recette gâteau au chocolat,9,8,Team 5
+q01238589936274,recette maquereau au vin blanc,17,7,Team 5
+q01238589936278,recette pommes de terre,16,6,Team 5
+q01238589936285,recettes blanquette de veau,14,7,Team 5
+q01238589936319,reseau voltaire,18,6,Team 5
+q01238589936360,roti de veau orlof,9,7,Team 5
+q01238589936361,roti veau,9,6,Team 5
+q01238589936365,rouleau de printemps,25,10,Team 5
+q01238589936410,sauté de veau,37,18,Team 5
+q01238589936484,tableau open australie,11,6,Team 5
+q01238589936494,tarte poireaux,30,13,Team 5
+q01238589936600,télé loisirs,23,6,Team 5
+q01238589936630,village de l'emploi,12,7,Team 5
+q01238589936631,ville de chateaudun,15,8,Team 5
+q01238589936648,voiture d'occasion,35,7,Team 5
+q01238589936650,voiture electrique chinoise,17,6,Team 5
+q0123863,gateau noix de coco,16,9,Team 5
+q0123873,gateau semoule,12,7,Team 5
+q0123929,gâteau chocolat,10,7,Team 5
+q012394489280606,arreche beaufort,34,6,Team 5
+q012394489280660,beauté porno,19,6,Team 5
+q012394489280700,bourse a l'emploi public,17,8,Team 5
+q012394489280997,cours argent,13,6,Team 5
+q012394489281040,cumul emploi retraite,14,6,Team 5
+q012394489281170,enneigement valloire,12,7,Team 5
+q012394489281262,filet maquereau,16,8,Team 5
+q012394489281275,fond de veau,11,6,Team 5
+q012394489281296,fuseau horaire,14,6,Team 5
+q012394489281304,gateau a la noisette,17,6,Team 5
+q012394489281361,guerre de cent ans,8,6,Team 5
+q012394489281372,gâteau,12,8,Team 5
+q012394489281719,maquereau au four,11,8,Team 5
+q012394489281834,norovirus,17,6,Team 5
+q012394489281845,nouveau duster,21,6,Team 5
+q012394489281851,nouveau vaccin covid,11,6,Team 5
+q012394489281943,paupiette de veau,12,8,Team 5
+q012394489282127,ragoût d'agneau,11,8,Team 5
+q012394489282143,recette fondue poireau,9,6,Team 5
+q012394489282160,recette gigot d'agneau,8,6,Team 5
+q012394489282166,recette gâteau crème de marron,11,7,Team 5
+q012394489282235,rideaux thermiques,15,6,Team 5
+q012394489282259,récupérateur d'eau de pluie,56,6,Team 5
+q012394489282336,soupe poireau,10,6,Team 5
+q012394489282409,taxe habitation 2021,10,6,Team 5
+q012394489282474,télé loisirs tnt,11,7,Team 5
+q012396,atlantic eau,7,6,Team 5
