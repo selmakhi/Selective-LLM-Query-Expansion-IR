@@ -24,13 +24,13 @@ Python 3.11.9 · Java : openjdk version "17.0.21.1" 2026-11-17 · python-terrier
 - Modèle : BM25, k1=1.2, b=0.75.
 
 ## Évaluation
-- Métriques calculées : P@5, R@5, AP et NDCG@5.
-- Évaluateur utilisé : SmokeEvaluator (évaluation provisoire).
+- Évaluateur utilisé : évaluateur commun du projet.
+- Métriques calculées : MAP, P@5, R@5, AP, NDCG@5 et Judged@5.
 - Nombre de requêtes évaluées : 599.
 
 ## Résultats
 - Voir `smoke_test.md`.
 
 ## Limites
-- Les qrels sont incomplets.
-- Les métriques doivent être validées avec le protocole officiel avant les expériences finales.
+- Les qrels sont incomplets : les documents non jugés ne sont pas nécessairement non pertinents.
+- Les performances dépendent du corpus, des requêtes et du protocole d'évaluation.
